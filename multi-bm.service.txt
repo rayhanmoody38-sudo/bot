@@ -1,0 +1,18 @@
+[Unit]
+Description=Multi BM Suite Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/multi-bm-suite
+ExecStart=/opt/multi-bm-suite/venv/bin/python /opt/multi-bm-suite/app.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+StandardOutput=append:/opt/multi-bm-suite/bot.log
+StandardError=append:/opt/multi-bm-suite/bot.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,720 @@
+[2026-12-04 13:29:13] INFO    ▶ Multi BM Suite bot starting…
+[2026-12-04 13:29:54] INFO    ▶ Multi BM Suite bot starting…
+[2026-12-04 13:29:55] INFO    bot initialized
+[2026-12-04 13:38:18] INFO    ▶ queue started (3 workers)
+[2026-12-04 13:38:18] INFO    [w0] started
+[2026-12-04 13:38:18] INFO    [#1] start
+[2026-12-04 13:38:18] INFO    [w1] started
+[2026-12-04 13:38:18] INFO    [w2] started
+[2026-12-04 13:39:10] INFO    [#1] created 5 BMs
+[2026-12-04 13:39:11] INFO    [w0] cookie #1 → done
+[2026-12-04 13:39:45] INFO    [w0] stopped
+[2026-12-04 13:39:47] INFO    [w2] stopped
+[2026-12-04 13:39:47] INFO    [w1] stopped
+[2026-12-04 13:39:47] INFO    queue complete (auto-stop)
+[2026-12-04 13:42:23] INFO    ▶ queue started (3 workers)
+[2026-12-04 13:42:23] INFO    [w0] started
+[2026-12-04 13:42:23] INFO    [#2] start
+[2026-12-04 13:42:23] INFO    [w1] started
+[2026-12-04 13:42:23] INFO    [w2] started
+[2026-12-04 13:43:09] INFO    [w1] stopped
+[2026-12-04 13:43:09] INFO    [w2] stopped
+[2026-12-04 13:43:09] INFO    [w0] stopped
+[2026-12-04 13:43:10] INFO    queue complete (auto-stop)
+[2026-12-04 13:44:07] INFO    ▶ queue started (3 workers)
+[2026-12-04 13:44:07] INFO    [w0] started
+[2026-12-04 13:44:08] INFO    [#3] start
+[2026-12-04 13:44:08] INFO    [w1] started
+[2026-12-04 13:44:08] INFO    [w2] started
+[2026-12-04 13:44:32] INFO    [#3] created 2 BMs (stopped: limit_or_block)
+[2026-12-04 13:44:33] INFO    [w0] cookie #3 → done
+[2026-12-04 13:45:06] INFO    [w1] stopped
+[2026-12-04 13:45:06] INFO    [w2] stopped
+[2026-12-04 13:45:07] INFO    [w0] stopped
+[2026-12-04 13:45:08] INFO    queue complete (auto-stop)
+[2026-12-04 13:55:19] INFO    ▶ Multi BM Suite bot initialized (Admin Controlled)
+[2026-12-04 14:08:44] WARNING Old database schema detected. Dropping old tables...
+[2026-12-04 14:18:49] ERROR   Update caused error: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-12-04 14:26:13] ERROR   Update caused error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-04 14:26:19] ERROR   Update caused error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-04 14:26:24] ERROR   Update caused error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-04 15:50:25] ERROR   Update caused error: httpx.ReadError: 
+[2026-12-04 15:51:22] ERROR   Update caused error: httpx.ReadError: 
+[2026-12-04 15:51:34] ERROR   Update caused error: httpx.ReadError: 
+[2026-12-05 06:51:09] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:13] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:15] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:21] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:28] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:33] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:37] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:46] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:51:52] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:08] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:20] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:24] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:42] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:52:46] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:53:14] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:53:18] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:53:48] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:53:53] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:54:23] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:54:27] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:54:58] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:55:03] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:55:34] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:55:38] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:56:09] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:56:13] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:56:43] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:56:48] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:57:18] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:57:22] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:57:53] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:57:57] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:58:28] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:58:32] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:59:03] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:59:07] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:59:37] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 06:59:42] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:00:12] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:00:16] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:00:47] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:00:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:01:22] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:01:26] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:01:57] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:02:01] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:02:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:02:36] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:03:06] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:03:11] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:03:41] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:03:45] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:04:16] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:04:20] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:04:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:04:55] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:05:26] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:05:30] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:06:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:06:05] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:06:35] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:06:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:07:10] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:07:14] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:07:45] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:07:49] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:08:21] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:08:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:08:55] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:09:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:09:30] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:09:35] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:10:05] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:10:09] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:10:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:10:44] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:11:15] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:11:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:11:50] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:11:54] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:12:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:12:29] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:12:59] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:13:04] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:13:34] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:13:38] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:14:09] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:14:13] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:14:44] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:14:48] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:15:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:15:23] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:15:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:15:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:15:58] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:15:58] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:15:59] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:00] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:00] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:03] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:03] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:06] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:08] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:11] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:16] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:19] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:30] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:44] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:16:47] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:17:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:17:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:17:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:17:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:18:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:18:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:18:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:18:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:19:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:19:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:19:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:19:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:20:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:20:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:20:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:20:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:21:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:21:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:21:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:21:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:22:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:22:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:22:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:22:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:23:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:23:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:23:40] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:23:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:10] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:51] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:52] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:52] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:54] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:24:59] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:25:04] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:25:04] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:25:13] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:25:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:25:29] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:25:47] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:25:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:26:17] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:26:22] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:26:52] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:26:56] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:27:27] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:27:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:28:02] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:28:06] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:28:37] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:28:41] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:29:12] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:29:16] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:29:46] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:29:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:30:21] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:30:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:30:56] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:31:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:31:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:31:35] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:32:05] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:32:10] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:32:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:32:44] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:33:15] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:33:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:33:50] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:33:54] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:34:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:34:29] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:05] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:06] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:11] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:12] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:18] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:23] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:29] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:34] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:38] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:47] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:35:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:36:03] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:36:07] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:36:26] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:36:30] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:36:56] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:37:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:37:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:37:35] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:38:06] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:38:10] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:38:41] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:38:45] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:39:16] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:39:20] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:39:51] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:39:55] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:40:26] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:40:30] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:41:01] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:41:05] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:41:35] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:41:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:42:10] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:42:15] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:42:45] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:42:49] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:43:20] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:43:24] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 07:43:41] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:42] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:44] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:46] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:49] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:54] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:43:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:02] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:14] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:31] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:44:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:45:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:45:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:45:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:45:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:46:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:46:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:46:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:46:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:47:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:47:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:47:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:47:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:48:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:48:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:48:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:48:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:49:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:49:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:49:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:49:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:50:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:50:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:50:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:50:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:51:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:51:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:51:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:51:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:52:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:52:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:52:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:52:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:53:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:53:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:53:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:53:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:54:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:54:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:54:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:54:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:55:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:55:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:55:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:55:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:56:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:56:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:56:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:56:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:57:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:57:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:57:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:57:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:58:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:58:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:58:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:58:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:59:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:59:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:59:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 07:59:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:00:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:00:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:00:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:00:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:01:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:01:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:01:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:01:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:02:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:02:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:02:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:02:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:03:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:03:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:03:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:03:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:04:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:04:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:04:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:04:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:05:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:05:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:05:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:05:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:06:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:06:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:06:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:06:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:07:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:07:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:07:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:07:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:08:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:08:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:08:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:08:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:09:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:09:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:09:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:09:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:10:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:10:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:10:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:10:56] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:11:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:11:26] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:11:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:11:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:12:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:12:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:12:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:12:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:13:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:13:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:13:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:13:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:14:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:14:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:14:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:14:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:15:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:15:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:15:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:15:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:16:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:16:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:16:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:16:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:17:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:17:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:17:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:17:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:18:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:18:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:18:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:18:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:19:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:19:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:19:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:19:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:20:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:20:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:20:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:20:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:21:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:21:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:21:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:21:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:22:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:22:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:22:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:22:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:23:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:23:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:23:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:23:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:24:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:24:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:24:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:24:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:25:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:25:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:25:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:25:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:26:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:26:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:26:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:26:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:27:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:27:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:27:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:27:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:28:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:28:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:28:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:28:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:29:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:29:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:29:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:29:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:30:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:30:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:30:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:30:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:31:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:31:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:31:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:31:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:32:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:32:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:32:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:32:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:33:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:33:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:33:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:33:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:34:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:34:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:34:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:34:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:35:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:35:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:35:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:35:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:36:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:36:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:36:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:36:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:37:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:37:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:37:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:37:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:38:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:38:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:38:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:38:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:39:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:39:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:39:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:39:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:40:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:40:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:40:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:40:57] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:41:25] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:41:27] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 08:41:55] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 09:33:48] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:33:52] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:33:53] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:33:58] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:04] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:07] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:12] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:16] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:19] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:39] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:47] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:34:59] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:35:03] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:35:21] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:35:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:35:52] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:35:56] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:36:27] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:36:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:37:01] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:37:06] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:37:36] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:37:40] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:38:11] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:38:15] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:38:46] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:38:50] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:39:21] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:39:25] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:39:56] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:40:00] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:40:31] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:40:36] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:41:07] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:41:11] ERROR   Error: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-12-05 09:42:26] INFO    Auto-wiped all work data for user 5504053909, batch 1796456513
+[2026-12-05 09:46:07] INFO    Auto-wiped all work data for user 5504053909, batch 1796456741
+[2026-12-05 09:50:26] ERROR   Error: httpx.ConnectError: All connection attempts failed
+[2026-12-05 10:03:52] ERROR   Error: httpx.ReadError: 
+[2026-12-05 10:07:48] ERROR   Error: httpx.ReadError: 
+[2026-12-05 10:28:58] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:28:59] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:00] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:03] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:06] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:11] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:19] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:30] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:29:47] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:30:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:30:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:31:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:31:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:32:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:32:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:33:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:33:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:34:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:34:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:35:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:35:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:36:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:36:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:37:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:37:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:38:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:38:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:39:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:39:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:40:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:40:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:41:13] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 10:41:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 13:29:35] INFO    Auto-wiped all work data for user 5504053909, batch 1796470150
+[2026-12-05 13:30:36] INFO    Auto-wiped all work data for user 5504053909, batch 1796470216
+[2026-12-05 14:16:30] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:31] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:32] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:34] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:38] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:43] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:16:50] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:17:02] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:17:19] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:17:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:18:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:18:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:19:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:19:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:20:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:20:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:21:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:21:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:22:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:22:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:23:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:23:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:24:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:24:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:25:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:25:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:26:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:26:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:27:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:27:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:28:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:28:45] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:29:15] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:31:33] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:31:35] ERROR   Error: httpx.ReadError: 
+[2026-12-05 14:39:37] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 14:39:38] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-05 17:54:44] INFO    Auto-wiped all work data for user 5504053909, batch 1796486054
+[2026-12-05 20:24:22] INFO    Auto-wiped all work data for user 5504053909, batch 1796495017
+[2026-12-06 11:46:21] INFO    Auto-wiped all work data for user 5504053909, batch 1796550372
+[2026-12-06 11:47:49] INFO    Auto-wiped all work data for user 5504053909, batch 1796550417
+[2026-12-06 12:02:10] INFO    Auto-wiped work data for user 5504053909, batch 1796551285
+[2026-12-06 12:17:46] INFO    Auto-wiped work data for user 5504053909, batch 1796552220
+[2026-12-06 12:33:52] INFO    Auto-wiped work data for user 5504053909, batch 1796553222
+[2026-12-06 12:34:41] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-06 12:34:42] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-06 12:34:44] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-06 12:34:46] ERROR   Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-12-06 12:37:51] ERROR   Error: httpx.ReadError: 
+[2026-12-06 12:37:53] ERROR   Error: httpx.ReadError: 
+[2026-12-06 12:38:13] ERROR   Error: httpx.ReadError: 
+[2026-12-06 12:41:14] ERROR   Error: httpx.ReadError: 
+[2026-12-06 12:41:48] INFO    Auto-wiped work data for user 5504053909, batch 1796553687
+[2026-12-06 12:51:15] INFO    Auto-wiped work data for user 5504053909, batch 1796554239
+[2026-12-08 16:00:39] INFO    Auto-wiped all work data for user 5504053909, batch 1796738429
+[2026-12-08 16:06:42] INFO    Auto-wiped all work data for user 5504053909, batch 1796738780
+[2026-12-08 16:09:21] INFO    Cookie 40: Opening 2 BM tabs for ad account creation...
+[2026-12-08 16:09:27] INFO    Auto-wiped all work data for user 5504053909, batch 1796738941
+[2026-12-08 16:18:55] INFO    Auto-wiped all work data for user 5504053909, batch 1796739521
+[2026-12-08 16:25:03] INFO    Cookie 42: Opening 2 BM tabs for ad account creation...
+[2026-12-08 16:25:04] INFO    Auto-wiped all work data for user 5504053909, batch 1796739884
+[2026-12-08 16:32:16] INFO    Cookie 43: BM 1/5 created → JK Store 7781 (id=unknown)
+[2026-12-08 16:32:16] WARNING BM 'JK Store 7781' UNKNOWN id. snippet: for (;;);{"__ar":1,"rid":"Ag1K-SYlCiVjLuLgAD-kWuA","payload":"https:\/\/business.facebook.com\/?business_id=1479077360956782&splash=1","lid":"7716940965983943578"}
+[2026-12-08 16:32:22] INFO    Cookie 43: BM 2/5 created → JK Store 9541 (id=unknown)
+[2026-12-08 16:32:22] WARNING BM 'JK Store 9541' UNKNOWN id. snippet: for (;;);{"__ar":1,"rid":"AE2l0AQOvuQKbr8wliazS0f","payload":"https:\/\/business.facebook.com\/?business_id=1210313208344727&splash=1","lid":"7716940995962404451"}
+[2026-12-08 16:32:24] WARNING BM 3: creation stopped (limit_or_block)
+[2026-12-08 16:32:24] INFO    Cookie 43: 2 unknown BM(s) — scraping home...
+[2026-12-08 16:32:30] INFO    Cookie 43: scraped 0 BMs from home
+[2026-12-08 16:32:30] WARNING   ✗ could not resolve 'JK Store 7781'
+[2026-12-08 16:32:30] WARNING   ✗ could not resolve 'JK Store 9541'
+[2026-12-08 16:32:32] INFO    Auto-wiped work data for user 5504053909, batch 1796740323
+[2026-12-08 16:49:47] INFO    ▶ Multi BM Suite bot starting…
+[2026-12-08 16:49:48] INFO    ✅ Bot polling started.
+[2026-12-08 16:49:54] ERROR   Polling crashed: Timed out
+[2026-12-08 16:51:38] INFO    ▶ Multi BM Suite bot starting…
+[2026-12-08 16:51:38] INFO    ⚠️ No proxy configured. Telegram блок হলে .env-এ PROXY_URL সেট করুন।
+[2026-12-08 16:51:39] INFO    ✅ Bot polling started.
+[2026-12-08 16:51:40] INFO    bot initialized
+[2026-12-08 16:52:28] INFO    ▶ Multi BM Suite bot starting…
+[2026-12-08 16:52:28] INFO    ⚠️ No proxy configured. Telegram блок হলে .env-এ PROXY_URL সেট করুন।
+[2026-12-08 16:52:30] INFO    ✅ Bot polling started.
+[2026-12-08 16:52:30] INFO    bot initialized
+[2026-12-08 17:01:53] INFO    [cookie 45] found 2 BM(s)
+[2026-12-08 17:02:10] INFO    [cookie 45] BM 1479077360956782: 0 ad(s) 
+[2026-12-08 17:02:25] INFO    [cookie 45] BM 1210313208344727: 0 ad(s) 
+[2026-12-08 17:02:27] INFO    Auto-wiped all work data for user 8174547786, batch 1796742095
+[2026-12-08 17:06:10] INFO    Auto-wiped all work data for user 5504053909, batch 1796742356
+[2026-12-08 17:09:17] INFO    [cookie 47] Waiting for BM list to render...
+[2026-12-08 17:09:32] INFO    [cookie 47] Timeout waiting for BM cards, trying to extract anyway...
+[2026-12-08 17:09:35] INFO    [cookie 47] found 2 BM(s)
+[2026-12-08 17:09:40] INFO    [cookie 47] Tab opened for BM 1479077360956782, waiting for page load...
+[2026-12-08 17:09:52] INFO    [cookie 47] BM 1479077360956782: 0 ad(s) 
+[2026-12-08 17:09:56] INFO    [cookie 47] Tab opened for BM 1210313208344727, waiting for page load...
+[2026-12-08 17:10:06] INFO    [cookie 47] BM 1210313208344727: 0 ad(s) 
+[2026-12-08 17:10:08] INFO    Auto-wiped all work data for user 5504053909, batch 1796742545
+[2026-12-08 17:15:09] INFO    [cookie 48] Waiting for BM list to render...
+[2026-12-08 17:15:24] INFO    [cookie 48] Timeout waiting for BM cards, trying to extract anyway...
+[2026-12-08 17:15:27] INFO    [cookie 48] found 2 BM(s)
+[2026-12-08 17:15:27] INFO    [cookie 48] Opening tab for BM 1479077360956782
+[2026-12-08 17:15:36] INFO    [cookie 48] Running Ad Account Script for BM 1479077360956782
+[2026-12-08 17:15:45] INFO    [cookie 48] BM 1479077360956782: 0 ad(s) 
+[2026-12-08 17:15:45] INFO    [cookie 48] Opening tab for BM 1210313208344727
+[2026-12-08 17:15:53] INFO    [cookie 48] Running Ad Account Script for BM 1210313208344727
+[2026-12-08 17:16:02] INFO    [cookie 48] BM 1210313208344727: 0 ad(s) 
+[2026-12-08 17:16:03] INFO    Auto-wiped all work data for user 5504053909, batch 1796742899
+[2026-12-08 17:21:07] INFO    [cookie 49] Waiting for BM list to render...
+[2026-12-08 17:21:22] INFO    [cookie 49] Timeout waiting for BM cards, trying to extract anyway...
+[2026-12-08 17:21:25] INFO    [cookie 49] found 2 BM(s)
+[2026-12-08 17:21:25] INFO    [cookie 49] Opening tab for BM 1479077360956782
+[2026-12-08 17:21:31] INFO    [cookie 49] Waiting 7 seconds for JS modules to load...
+[2026-12-08 17:21:38] INFO    [cookie 49] Running Ad Account Script for BM 1479077360956782
+[2026-12-08 17:21:40] INFO    [cookie 49] BM 1479077360956782: 0 ad(s) [LIMIT]
+[2026-12-08 17:21:40] INFO    [cookie 49] Opening tab for BM 1210313208344727
+[2026-12-08 17:21:44] INFO    [cookie 49] Waiting 7 seconds for JS modules to load...
+[2026-12-08 17:21:51] INFO    [cookie 49] Running Ad Account Script for BM 1210313208344727
+[2026-12-08 17:22:13] INFO    [cookie 49] BM 1210313208344727: 3 ad(s) 
+[2026-12-08 17:22:14] INFO    Auto-wiped all work data for user 5504053909, batch 1796743259
+[2026-12-08 17:28:48] INFO    Auto-wiped all work data for user 5504053909, batch 1796743710
+[2026-12-08 17:32:47] INFO    Auto-wiped all work data for user 5504053909, batch 1796743945
+[2026-12-08 17:33:10] INFO    [cookie 52] Waiting for BM list to render...
+[2026-12-08 17:33:25] INFO    [cookie 52] Timeout waiting for BM cards, trying to extract anyway...
+[2026-12-08 17:33:28] INFO    [cookie 52] found 2 BM(s)
+[2026-12-08 17:33:28] INFO    [cookie 52] Opening tab for BM 1842832250096734
+[2026-12-08 17:33:34] INFO    [cookie 52] Waiting 7 seconds for JS modules to load...
+[2026-12-08 17:33:41] INFO    [cookie 52] Running Ad Account Script for BM 1842832250096734
+[2026-12-08 17:33:51] INFO    [cookie 52] BM 1842832250096734: 1 ad(s) [LIMIT]
+[2026-12-08 17:33:51] INFO    [cookie 52] Opening tab for BM 1810360913376607
+[2026-12-08 17:33:57] INFO    [cookie 52] Waiting 7 seconds for JS modules to load...
+[2026-12-08 17:34:04] INFO    [cookie 52] Running Ad Account Script for BM 1810360913376607
+[2026-12-08 17:34:20] INFO    [cookie 52] BM 1810360913376607: 3 ad(s) 
+[2026-12-08 17:34:21] INFO    Auto-wiped all work data for user 5504053909, batch 1796743980
